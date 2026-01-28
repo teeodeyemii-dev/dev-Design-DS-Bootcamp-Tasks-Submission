@@ -1,0 +1,33 @@
+First commit for the Dev and Design Python Bootcamp
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   Week_3_-_Python_Basics/input.py
+#	new file:   Week_3_-_Python_Basics/math.py
+#	new file:   Week_3_-_Python_Basics/number.py
+#	new file:   Week_3_-_Python_Basics/string.py
+#	new file:   Week_3_-_Python_Basics/variable.py
+#	new file:   Week_4_-_Control_Flows/comparison_operators.py
+#	new file:   Week_4_-_Control_Flows/control_flow_examples.py
+#	new file:   Week_4_-_Control_Flows/if_else_statement.py
+#	new file:   Week_4_-_Control_Flows/input_validation.py
+#	new file:   Week_4_-_Control_Flows/logical_operators.py
+#	new file:   Week_4_-_Lists/access_list_items.py
+#	new file:   Week_4_-_Lists/intro.py
+#	new file:   Week_4_-_Lists/list.py
+#	new file:   Week_4_-_Lists/list_slicing.py
+#	new file:   Week_4_-_Loops/break.py
+#	new file:   Week_4_-_Loops/continue.py
+#	new file:   Week_4_-_Loops/exercises/greetings.py
+#	new file:   Week_4_-_Loops/exercises/investment_calculator.py
+#	new file:   Week_4_-_Loops/exercises/student_grades_tracker.py
+#	new file:   Week_4_-_Loops/exercises/week_4_task.py
+#	new file:   Week_4_-_Loops/for_loop.py
+#	new file:   Week_4_-_Loops/intro.py
+#	new file:   Week_4_-_Loops/while_loop.py
+#
