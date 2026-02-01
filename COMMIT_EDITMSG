@@ -1,24 +1,13 @@
-Second commit
+updated note
 # Please enter the commit message for your changes. Lines starting
 # with '#' will be ignored, and an empty message aborts the commit.
 #
-# On branch master
+# On branch main
 # Your branch is up to date with 'origin/master'.
 #
 # Changes to be committed:
-#	new file:   Week_5_-_Dictionaries/accessing_dictionary_values.py
-#	new file:   Week_5_-_Dictionaries/dictionary_methods.py
-#	new file:   Week_5_-_Dictionaries/dictionary_operations.py
-#	new file:   Week_5_-_Dictionaries/exercises/premier_league_match_analysis.py
-#	new file:   Week_5_-_Dictionaries/exercises/website_traffic_analytics.py
-#	new file:   Week_5_-_Dictionaries/intro.py
-#	new file:   Week_5_-_Dictionaries/items_method.py
-#	new file:   Week_5_-_Dictionaries/tasks/task.md
-#	new file:   Week_5_-_Working_with_Files/append_to_files.py
-#	new file:   Week_5_-_Working_with_Files/intro.py
-#	new file:   Week_5_-_Working_with_Files/lesson_note.md
-#	new file:   Week_5_-_Working_with_Files/processing_csv_data.py
-#	new file:   Week_5_-_Working_with_Files/reading_file_lines.py
-#	new file:   Week_5_-_Working_with_Files/reading_from_files.py
-#	new file:   Week_5_-_Working_with_Files/write_to_files.py
+#	modified:   Week_4_-_Lists/access_list_items.py
+#	modified:   Week_5_-_Dictionaries/accessing_dictionary_values.py
+#	modified:   Week_5_-_Dictionaries/intro.py
+#	modified:   Week_5_-_Dictionaries/items_method.py
 #
